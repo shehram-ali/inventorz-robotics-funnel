@@ -24,13 +24,13 @@ const LandingPage = () => {
         {/* Main Content */}
         <div className="flex flex-col lg:flex-row items-center justify-center gap-8 lg:gap-16 mb-12">
           <div className="text-center lg:text-left">
-            <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-orange-title italic mb-4">
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-orange-title mb-4">
               FREE
             </h1>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight">
               AI & ROBOTICS<br />
-              <span className="text-gold">MASTERCLASS</span><br />
-              FOR <span className="text-gold">PARENTS</span>
+              MASTERCLASS<br />
+              FOR <span className="text-orange-title">PARENTS</span>
             </h2>
           </div>
 
