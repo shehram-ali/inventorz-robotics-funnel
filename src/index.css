@@ -38,10 +38,11 @@
 
     /* Custom colors */
     --gold: 36 100% 50%;
-    --gold-light: 43 100% 60%;
-    --orange: 24 100% 50%;
-    --coral: 10 80% 55%;
+    --gold-light: 43 95% 65%;
+    --orange-title: 38 83% 61%;
+    --coral: 6 71% 62%;
     --green-cta: 145 63% 42%;
+    --price-red: 0 84% 60%;
   }
 
   .dark {
@@ -67,7 +68,7 @@
 @layer components {
   .gradient-button {
     @apply relative overflow-hidden font-bold text-lg px-8 py-4 rounded-full transition-all duration-300;
-    background: linear-gradient(135deg, hsl(var(--orange)) 0%, hsl(var(--gold)) 50%, hsl(var(--gold-light)) 100%);
+    background: linear-gradient(135deg, hsl(var(--coral)) 0%, hsl(var(--gold-light)) 100%);
   }
 
   .gradient-button:hover {
@@ -107,7 +108,8 @@
   }
 
   .price-crossed {
-    @apply line-through text-muted-foreground;
+    @apply line-through;
+    color: hsl(var(--price-red));
   }
 
   .price-free {

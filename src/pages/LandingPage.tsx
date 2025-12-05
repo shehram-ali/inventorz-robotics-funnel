@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router-dom";
-import { Lock } from "lucide-react";
+import { Lock, Check } from "lucide-react";
 import Logo from "@/components/Logo";
 import kitBox from "@/assets/kit-box.png";
 
@@ -24,7 +24,7 @@ const LandingPage = () => {
         {/* Main Content */}
         <div className="flex flex-col lg:flex-row items-center justify-center gap-8 lg:gap-16 mb-12">
           <div className="text-center lg:text-left">
-            <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-gold italic mb-4">
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-orange-title italic mb-4">
               FREE
             </h1>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight">
@@ -61,19 +61,19 @@ const LandingPage = () => {
           </h3>
           <ul className="space-y-4 text-lg text-foreground">
             <li className="flex items-start gap-3">
-              <span className="text-gold">•</span>
+              <Check className="w-6 h-6 text-gold flex-shrink-0 mt-0.5" />
               <span>4 things parents should absolutely avoid for their child's success with AI and robotics.</span>
             </li>
             <li className="flex items-start gap-3">
-              <span className="text-gold">•</span>
+              <Check className="w-6 h-6 text-gold flex-shrink-0 mt-0.5" />
               <span>Discussion with a moon rover scientist with NASA about the best way to guide your kids get started.</span>
             </li>
             <li className="flex items-start gap-3">
-              <span className="text-gold">•</span>
+              <Check className="w-6 h-6 text-gold flex-shrink-0 mt-0.5" />
               <span>Uncovering a new learning mechanism that parents can use to teach AI and robotics to their kids in a physical, hands-on and fun way.</span>
             </li>
             <li className="flex items-start gap-3">
-              <span className="text-gold">•</span>
+              <Check className="w-6 h-6 text-gold flex-shrink-0 mt-0.5" />
               <span>You're also get a kit for free by the end of the class for you to have your kids started directly.</span>
             </li>
           </ul>
