@@ -52,9 +52,10 @@ export default {
         },
         gold: "hsl(var(--gold))",
         "gold-light": "hsl(var(--gold-light))",
-        orange: "hsl(var(--orange))",
+        "orange-title": "hsl(var(--orange-title))",
         coral: "hsl(var(--coral))",
         "green-cta": "hsl(var(--green-cta))",
+        "price-red": "hsl(var(--price-red))",
       },
       borderRadius: {
         lg: "var(--radius)",
