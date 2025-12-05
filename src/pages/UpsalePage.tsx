@@ -86,7 +86,7 @@ const UpsalePage = () => {
               onClick={() => toggleMission(mission.id)}
             >
               <div className="flex items-start gap-4">
-                <div className={`w-6 h-6 rounded border-2 flex items-center justify-center mt-1 ${mission.disabled ? "bg-muted border-muted" : selectedMissions.includes(mission.id) ? "bg-gold border-gold" : "border-muted-foreground"}`}>
+                <div className={`w-6 h-6 rounded border-2 flex items-center justify-center mt-1 ${mission.disabled ? "bg-muted border-muted" : selectedMissions.includes(mission.id) ? "bg-orange-title border-orange-title" : "border-muted-foreground"}`}>
                   {(mission.disabled || selectedMissions.includes(mission.id)) && (
                     <Check className="w-4 h-4 text-primary-foreground" />
                   )}
@@ -94,11 +94,11 @@ const UpsalePage = () => {
                 <div className="flex-1">
                   <div className="flex justify-between items-start">
                     <div>
-                      <h3 className="text-xl font-bold text-gold mb-2">{mission.name}</h3>
+                      <h3 className="text-xl font-bold text-orange-title mb-2">{mission.name}</h3>
                       <p className="text-foreground">{mission.description}</p>
                     </div>
                     <div className="text-right ml-4">
-                      <div className="text-xl font-bold text-gold">{mission.price} AED</div>
+                      <div className="text-xl font-bold text-orange-title">{mission.price} AED</div>
                       {mission.disabled && (
                         <span className="text-sm text-green-cta">Already purchased</span>
                       )}
@@ -114,7 +114,7 @@ const UpsalePage = () => {
             <div className="text-xl mb-2">
               Value: <span className="price-crossed">{totalValue} AED</span>
             </div>
-            <div className="text-3xl font-bold text-gold mb-6">
+            <div className="text-3xl font-bold text-orange-title mb-6">
               Special Price: {discountedPrice} AED
             </div>
             <button

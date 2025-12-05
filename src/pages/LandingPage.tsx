@@ -13,7 +13,7 @@ const LandingPage = () => {
       <main className="container mx-auto px-4 pb-12">
         {/* Hero Section */}
         <div className="text-center mb-8">
-          <div className="flex items-center justify-center gap-2 text-gold mb-6">
+          <div className="flex items-center justify-center gap-2 text-orange-title mb-6">
             <Lock className="w-5 h-5" />
             <span className="uppercase tracking-wide">
               Unlock the <span className="underline font-bold">New Learning Mechanism</span>
@@ -56,7 +56,7 @@ const LandingPage = () => {
 
         {/* What You'll Learn Section */}
         <div className="max-w-3xl mx-auto mb-12">
-          <h3 className="text-2xl md:text-3xl font-bold text-gold text-center mb-6">
+          <h3 className="text-2xl md:text-3xl font-bold text-orange-title text-center mb-6">
             In the masterclass we are going to discuss
           </h3>
           <ul className="space-y-4 text-lg text-foreground">
