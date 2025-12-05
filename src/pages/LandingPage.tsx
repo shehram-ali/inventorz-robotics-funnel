@@ -61,19 +61,27 @@ const LandingPage = () => {
           </h3>
           <ul className="space-y-4 text-lg text-foreground">
             <li className="flex items-start gap-3">
-              <Check className="w-6 h-6 text-gold flex-shrink-0 mt-0.5" />
+              <div className="w-6 h-6 rounded-full bg-orange-title flex items-center justify-center flex-shrink-0 mt-0.5">
+                <Check className="w-4 h-4 text-background" />
+              </div>
               <span>4 things parents should absolutely avoid for their child's success with AI and robotics.</span>
             </li>
             <li className="flex items-start gap-3">
-              <Check className="w-6 h-6 text-gold flex-shrink-0 mt-0.5" />
+              <div className="w-6 h-6 rounded-full bg-orange-title flex items-center justify-center flex-shrink-0 mt-0.5">
+                <Check className="w-4 h-4 text-background" />
+              </div>
               <span>Discussion with a moon rover scientist with NASA about the best way to guide your kids get started.</span>
             </li>
             <li className="flex items-start gap-3">
-              <Check className="w-6 h-6 text-gold flex-shrink-0 mt-0.5" />
+              <div className="w-6 h-6 rounded-full bg-orange-title flex items-center justify-center flex-shrink-0 mt-0.5">
+                <Check className="w-4 h-4 text-background" />
+              </div>
               <span>Uncovering a new learning mechanism that parents can use to teach AI and robotics to their kids in a physical, hands-on and fun way.</span>
             </li>
             <li className="flex items-start gap-3">
-              <Check className="w-6 h-6 text-gold flex-shrink-0 mt-0.5" />
+              <div className="w-6 h-6 rounded-full bg-orange-title flex items-center justify-center flex-shrink-0 mt-0.5">
+                <Check className="w-4 h-4 text-background" />
+              </div>
               <span>You're also get a kit for free by the end of the class for you to have your kids started directly.</span>
             </li>
           </ul>
