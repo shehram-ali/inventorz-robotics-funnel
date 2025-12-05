@@ -77,7 +77,7 @@ const VideoPage = () => {
               onClick={() => setFreeKitSelected(!freeKitSelected)}
             >
               <div className="flex items-start gap-4">
-                <div className={`w-6 h-6 rounded border-2 flex items-center justify-center mt-1 ${freeKitSelected ? "bg-gold border-gold" : "border-muted-foreground"}`}>
+                <div className={`w-6 h-6 rounded border-2 flex items-center justify-center mt-1 ${freeKitSelected ? "bg-orange-title border-orange-title" : "border-muted-foreground"}`}>
                   {freeKitSelected && <Check className="w-4 h-4 text-primary-foreground" />}
                 </div>
                 <div className="flex-1">
@@ -87,7 +87,7 @@ const VideoPage = () => {
                       <img src={certificate} alt="Certificate" className="w-32 h-24 object-contain" />
                     </div>
                     <div className="flex-1">
-                      <h3 className="text-xl font-bold text-gold mb-2">Mission 1 Laser Tripwire Kit</h3>
+                      <h3 className="text-xl font-bold text-orange-title mb-2">Mission 1 Laser Tripwire Kit</h3>
                       <p className="text-foreground mb-2">
                         Kids build a laser security system, if you cut or obstruct the laser beam the buzzer screams.
                       </p>
@@ -114,17 +114,17 @@ const VideoPage = () => {
               onClick={() => setWinterCampSelected(!winterCampSelected)}
             >
               <div className="flex items-start gap-4">
-                <div className={`w-6 h-6 rounded border-2 flex items-center justify-center mt-1 ${winterCampSelected ? "bg-gold border-gold" : "border-muted-foreground"}`}>
+                <div className={`w-6 h-6 rounded border-2 flex items-center justify-center mt-1 ${winterCampSelected ? "bg-orange-title border-orange-title" : "border-muted-foreground"}`}>
                   {winterCampSelected && <Check className="w-4 h-4 text-primary-foreground" />}
                 </div>
                 <div className="flex-1">
-                  <h3 className="text-xl font-bold text-gold mb-2">Winter Camp Course</h3>
+                  <h3 className="text-xl font-bold text-orange-title mb-2">Winter Camp Course</h3>
                   <p className="text-foreground mb-2">
                     Complete hands-on AI & Robotics winter camp experience for your kids.
                   </p>
                 </div>
                 <div className="text-right">
-                  <div className="text-3xl font-bold text-gold">600 AED</div>
+                  <div className="text-3xl font-bold text-orange-title">600 AED</div>
                 </div>
               </div>
             </div>
@@ -132,7 +132,7 @@ const VideoPage = () => {
             {/* Total & Confirm */}
             <div className="text-center">
               <div className="text-2xl mb-4">
-                Total: <span className="font-bold text-gold">{calculateTotal()} AED</span>
+                Total: <span className="font-bold text-orange-title">{calculateTotal()} AED</span>
               </div>
               <button
                 onClick={handleConfirmOrder}
